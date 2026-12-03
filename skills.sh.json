@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Storyboard",
+      "description": "Turn a shot list into storyboard sheets for film, ads and animation.",
+      "skills": ["storyboard-md"]
+    }
+  ]
+}

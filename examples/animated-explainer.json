@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/storyboard-md/main/schema/storyboard-md.schema.json",
+  "title": "How a heat pump moves warmth",
+  "client": "Thermo Tales, episode 4",
+  "director": "Lena Sorokina",
+  "version": "Animatic 1",
+  "date": "9 Mar 2026",
+  "format": "1:1",
+  "layout": "rows",
+  "perPage": 4,
+  "theme": "pencil",
+  "paper": "a4",
+  "lang": "en",
+  "shots": [
+    {
+      "scene": 1,
+      "shot": 1,
+      "size": "WS",
+      "move": "static",
+      "duration": 6,
+      "action": "A cold house at dusk, tinted blue. Wavy cold lines drift out through the walls.",
+      "dialogue": "Narrator: Heat always wants to leave a home.",
+      "sound": "Wind. A ukulele loop begins."
+    },
+    {
+      "scene": 1,
+      "shot": 2,
+      "size": "MS",
+      "move": "pan-right",
+      "duration": 8,
+      "action": "A grey box sits outside: the heat pump. Its cartoon fan turns slowly.",
+      "dialogue": "Narrator: A heat pump does not make heat. It moves it."
+    },
+    {
+      "scene": 2,
+      "shot": 3,
+      "size": "CU",
+      "move": "dolly-in",
+      "duration": 8,
+      "action": "Inside the pipe, a bead of refrigerant in tiny sunglasses grabs a warm orange sparkle from the air.",
+      "sound": "Sparkle pick-up chime."
+    },
+    {
+      "scene": 2,
+      "shot": 4,
+      "size": "MS",
+      "move": "tilt-up",
+      "duration": 7,
+      "action": "The bead rides into the compressor. It squeezes, glows red and puffs up.",
+      "dialogue": "Narrator: Squeeze it, and it gets hotter."
+    },
+    {
+      "scene": 3,
+      "shot": 5,
+      "size": "WS",
+      "move": "zoom-out",
+      "duration": 8,
+      "action": "Indoors, orange sparkles pour from a radiator. The cold lines melt away.",
+      "sound": "Ukulele resolves."
+    },
+    {
+      "scene": 3,
+      "shot": 6,
+      "size": "INS",
+      "move": "static",
+      "duration": 5,
+      "action": "End card: a simple diagram of the loop. Caption: example.com/heat",
+      "dialogue": "Narrator: Warmth, borrowed and returned."
+    }
+  ]
+}

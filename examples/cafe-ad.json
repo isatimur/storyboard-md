@@ -1,0 +1,90 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/storyboard-md/main/schema/storyboard-md.schema.json",
+  "title": "Morning Ritual · 30 sec",
+  "client": "Lantern Street Coffee",
+  "director": "Ines Calloway",
+  "version": "v3",
+  "date": "12 Feb 2026",
+  "format": "16:9",
+  "layout": "grid",
+  "perPage": 6,
+  "blanks": true,
+  "theme": "clean",
+  "paper": "a4",
+  "lang": "en",
+  "shots": [
+    {
+      "scene": 1,
+      "shot": "1A",
+      "size": "WS",
+      "move": "dolly-in",
+      "duration": 4,
+      "action": "Dawn on a quiet high street. Lanterns still lit. A shutter rolls up.",
+      "sound": "Distant birds. Shutter rattle."
+    },
+    {
+      "scene": 1,
+      "shot": "1B",
+      "size": "CU",
+      "move": "static",
+      "duration": 3,
+      "action": "Hands tamp fresh grounds into a portafilter.",
+      "sound": "Tamp, click, lock."
+    },
+    {
+      "scene": 2,
+      "shot": "2A",
+      "size": "MS",
+      "move": "pan-right",
+      "duration": 3,
+      "action": "The barista slides a cup along the counter to a waiting cyclist.",
+      "dialogue": "Usual?",
+      "sound": "Cup scrapes on wood."
+    },
+    {
+      "scene": 2,
+      "shot": "2B",
+      "size": "ECU",
+      "move": "tilt-down",
+      "duration": 3,
+      "action": "Steam curls above the crema.",
+      "sound": "Soft hiss."
+    },
+    {
+      "scene": 2,
+      "shot": "2C",
+      "size": "OTS",
+      "move": "track-left",
+      "duration": 4,
+      "action": "The cyclist walks to the window seat and turns her phone face down.",
+      "sound": "Helmet clicks on the table."
+    },
+    {
+      "scene": 3,
+      "shot": "3A",
+      "size": "WS",
+      "move": "crane-up",
+      "duration": 4,
+      "action": "The street fills with commuters. The café glows like a lantern.",
+      "sound": "City hum swells."
+    },
+    {
+      "scene": 3,
+      "shot": "3B",
+      "size": "MCU",
+      "move": "zoom-in",
+      "duration": 4,
+      "action": "She takes the first sip and smiles.",
+      "dialogue": "Now the day can start."
+    },
+    {
+      "scene": 3,
+      "shot": "3C",
+      "size": "INS",
+      "move": "static",
+      "duration": 5,
+      "action": "Paper cup on the sill. Tagline in chalk: Start slow.",
+      "sound": "Jingle sting. Fade."
+    }
+  ]
+}

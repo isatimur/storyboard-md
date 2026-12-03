@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a heat pump moves warmth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--pw:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cfd2d0;display:flex;flex-direction:column;align-items:center;gap:30px;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--pw);height:var(--ph);padding:var(--m);display:flex;flex-direction:column;gap:var(--sect);overflow:hidden;
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.2);overflow-wrap:anywhere}
+.tb{flex:none;height:var(--head);display:flex;align-items:stretch;justify-content:space-between;gap:6mm;min-width:0}
+.tb-main{min-width:0;display:flex;flex-direction:column;justify-content:center}
+.tb-title{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tb-meta{display:flex;align-items:center;gap:5mm;flex-wrap:nowrap;min-width:0}
+.tb-meta>div{min-width:0}
+.tb-meta dt,.tb-meta dd{white-space:nowrap}
+.tb-page{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;flex:none;white-space:nowrap}
+.stage{flex:none;height:var(--bh);display:grid;justify-content:center;align-content:start;
+  grid-template-columns:repeat(var(--cols),var(--colw));grid-auto-rows:var(--cellh);gap:var(--gut)}
+.ft{flex:none;height:var(--foot);display:flex;align-items:center;justify-content:space-between;gap:6mm;white-space:nowrap}
+.cell{min-width:0;min-height:0;display:flex;flex-direction:column;font-size:calc(var(--fs) * var(--s, 1))}
+.cell.row{flex-direction:row;gap:4mm}
+.c-head{flex:none;display:flex;align-items:center;gap:1.6mm;white-space:nowrap;overflow:hidden}
+.c-head>*{flex:none}
+.c-head .sp{flex:1 1 0;min-width:0}
+.cell:not(.row)>.c-head{height:5.5mm}
+.frame{position:relative;flex:none;overflow:hidden;align-self:center}
+.row>.frame{align-self:flex-start}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden}
+.f-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mv .halo,.mv .ln{stroke-linecap:round;stroke-linejoin:round}
+.mv .halo{color:var(--halo);stroke:currentColor;fill:currentColor;stroke-width:5.4px}
+.mv .ln{color:var(--arrow);stroke:currentColor;fill:currentColor;stroke-width:2.3px}
+.gd path{fill:none;stroke:var(--guide);stroke-width:.45px;stroke-dasharray:1.6 1.6}
+.gd .cx{stroke-dasharray:none;stroke-width:.6px}
+.f-move{position:absolute;white-space:nowrap}
+.cap,.side{min-height:0;overflow:hidden}
+.cap{flex:1 1 auto}
+.side{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+.cap p,.nt>div{white-space:pre-line}
+.cap p+p,.nt>div+div{margin-top:.28em}
+.lb{display:inline-block;margin-inline-end:.45em;font-style:normal}
+.nt{flex:1;min-height:0;overflow:hidden}
+.nt dt{display:block}
+.blank .ruled{display:block;border-bottom:.2mm solid var(--guide);height:3.4mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:10px}
+.preview .sheet{zoom:.5}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+@media print{
+  html,body{width:var(--pw)}
+  body{background:none;padding:0;display:block}
+  .sheet{box-shadow:none;margin:0;break-after:page;page-break-after:always}
+  .sheet:last-of-type{break-after:auto;page-break-after:auto}
+}
+
+.theme-classic{background:#fff;color:#141414;font-family:"Courier Prime","Courier New","Noto Sans Arabic","Noto Sans JP",ui-monospace,monospace;--halo:#fff;--arrow:#c8261b;--guide:#c4c4be}
+.theme-classic .tb{border:.5mm solid #141414;gap:0}
+.theme-classic .tb-main{flex:1;padding:0 4mm;border-inline-end:.3mm solid #141414}
+.theme-classic .tb-title{font-family:"Oswald","Arial Narrow",sans-serif;font-weight:600;font-size:17pt;line-height:1.15;text-transform:uppercase;letter-spacing:.03em}
+.theme-classic .tb-client{font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:#6b6b66;margin-top:.6mm}
+.theme-classic .tb-meta{gap:0;align-self:stretch}
+.theme-classic .tb-meta>div{display:flex;flex-direction:column;justify-content:center;padding:0 4mm;border-inline-end:.3mm solid #141414}
+.theme-classic .tb-meta dt{font-family:"Oswald",sans-serif;font-weight:500;font-size:5.8pt;letter-spacing:.2em;text-transform:uppercase;color:#6b6b66}
+.theme-classic .tb-meta dd{font-weight:700;font-size:9.5pt;margin-top:.6mm}
+.theme-classic .tb-page{background:#141414;color:#fff;padding:0 5mm;min-width:27mm;align-items:center}
+.theme-classic .pg{font-family:"Oswald",sans-serif;font-weight:600;font-size:15pt;letter-spacing:.04em}
+.theme-classic .pg i{font-style:normal;font-weight:400;font-size:6.2pt;letter-spacing:.22em;text-transform:uppercase;opacity:.75;margin:0 .6mm}
+.theme-classic .c-head{background:#141414;color:#fff;font-family:"Oswald","Arial Narrow",sans-serif;font-weight:500;font-size:1.08em;letter-spacing:.04em;padding:0 1.8mm}
+.theme-classic .c-head .sc::before{content:"SC ";font-weight:400;opacity:.7}
+.theme-classic .c-head .sc+.sh::before{content:" / ";opacity:.5}
+.theme-classic .c-no{font-weight:600}
+.theme-classic .c-size{border:.25mm solid #fff;padding:0 1.2mm;font-size:.92em;line-height:1.5}
+.theme-classic .c-size small{display:none}
+.theme-classic .c-dur{font-weight:600}
+.theme-classic .c-run{opacity:.65;font-weight:400}
+.theme-classic .c-run i{font-style:normal;font-size:.72em;letter-spacing:.14em;text-transform:uppercase;margin-inline-end:.6mm}
+.theme-classic .row>.side>.c-head{margin-bottom:1.6mm}
+.theme-classic .row>.side>.c-head .c-size small{display:inline;font-size:.84em;font-weight:400;opacity:.85}
+.theme-classic .frame{background:#f4f4f1;border:.4mm solid #141414}
+.theme-classic .cell:not(.row) .frame{border-top:0}
+.theme-classic .f-move{inset-inline-end:0;bottom:0;background:#141414;color:#fff;font-family:"Oswald",sans-serif;font-size:.84em;letter-spacing:.1em;text-transform:uppercase;padding:.3mm 1.6mm}
+.theme-classic .cap{margin-top:1.4mm;line-height:1.28}
+.theme-classic .cap .a{font-weight:400}
+.theme-classic .lb{font-family:"Oswald",sans-serif;font-weight:500;font-size:.8em;letter-spacing:.14em;color:#c8261b;text-transform:uppercase}
+.theme-classic .cap .d{font-style:italic}
+.theme-classic .cap .s{color:#6b6b66}
+.theme-classic .nt{line-height:1.32}
+.theme-classic .nt>div{display:grid;grid-template-columns:15mm 1fr;column-gap:2mm;padding:1mm 0;border-top:.2mm solid #cfcfc9}
+.theme-classic .nt dd{min-width:0}
+.theme-classic .nt .d dd{font-style:italic}
+.theme-classic .nt .m dd{color:#c8261b;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.theme-classic .ft{border-top:.3mm solid #141414;font-size:7.2pt;letter-spacing:.06em;text-transform:uppercase;padding-top:.6mm}
+.theme-classic .ft b{font-weight:700}
+
+</style>
+</head>
+<body>
+<section class="sheet theme-classic" style="--pw:297mm;--ph:210mm;--m:9mm;--head:17mm;--foot:6.5mm;--sect:3mm;--gut:4.5mm;--bh:162.5mm;--cols:2;--colw:137.25mm;--cellh:79mm;--fs:8.4pt" aria-label="Page 1"><header class="tb"><div class="tb-main"><h1 class="tb-title" dir="auto">How a heat pump moves warmth</h1><p class="tb-client" dir="auto">Thermo Tales, episode 4</p></div><dl class="tb-meta"><div><dt>Director</dt><dd dir="auto">Lena Sorokina</dd></div><div><dt>Version</dt><dd dir="auto">Animatic 1</dd></div><div><dt>Date</dt><dd dir="auto">9 Mar 2026</dd></div><div><dt>Format</dt><dd dir="auto">1:1</dd></div><div><dt>Runtime</dt><dd dir="auto">0:42</dd></div></dl><div class="tb-page"><span class="pg"><i>Page</i> 1 <i>of</i> 2</span></div></header><div class="stage"><figure class="cell row"><div class="frame" style="width:79mm;height:79mm"><svg class="gd" viewBox="0 0 100 100" aria-hidden="true"><path d="M33.33 0V100M66.67 0V100M0 33.3H100M0 66.7H100"/><path class="cx" d="M47 50H53M50 47V53"/></svg></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">1</span><span class="sh">1</span></span><span class="c-size" title="Wide shot">WS</span><span class="sp"></span><span class="c-dur">6s</span><span class="c-run"><i>run</i> 0:06</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Locked off</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">A cold house at dusk, tinted blue. Wavy cold lines drift out through the walls.</dd></div><div class="d"><dt class="lb">Dialogue</dt><dd dir="auto">Narrator: Heat always wants to leave a home.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Wind. A ukulele loop begins.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:79mm;height:79mm"><svg class="gd" viewBox="0 0 100 100" aria-hidden="true"><path d="M33.33 0V100M66.67 0V100M0 33.3H100M0 66.7H100"/><path class="cx" d="M47 50H53M50 47V53"/></svg><svg class="mv" viewBox="0 0 100 100" aria-hidden="true"><g class="halo"><path fill="none" d="M20 50L71 50"/><path d="M80 50L71 54.95L71 45.05Z"/></g><g class="ln"><path fill="none" d="M20 50L71 50"/><path d="M80 50L71 54.95L71 45.05Z"/></g></svg><span class="f-move">Pan right</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">1</span><span class="sh">2</span></span><span class="c-size" title="Medium shot">MS</span><span class="sp"></span><span class="c-dur">8s</span><span class="c-run"><i>run</i> 0:14</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Pan right</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">A grey box sits outside: the heat pump. Its cartoon fan turns slowly.</dd></div><div class="d"><dt class="lb">Dialogue</dt><dd dir="auto">Narrator: A heat pump does not make heat. It moves it.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:79mm;height:79mm"><svg class="gd" viewBox="0 0 100 100" aria-hidden="true"><path d="M33.33 0V100M66.67 0V100M0 33.3H100M0 66.7H100"/><path class="cx" d="M47 50H53M50 47V53"/></svg><svg class="mv" viewBox="0 0 100 100" aria-hidden="true"><g class="halo"><path fill="none" d="M16 85L31.72 63.29"/><path d="M37 56L35.73 66.19L27.71 60.39Z"/><path fill="none" d="M84 85L68.28 63.29"/><path d="M63 56L72.29 60.39L64.27 66.19Z"/></g><g class="ln"><path fill="none" d="M16 85L31.72 63.29"/><path d="M37 56L35.73 66.19L27.71 60.39Z"/><path fill="none" d="M84 85L68.28 63.29"/><path d="M63 56L72.29 60.39L64.27 66.19Z"/></g></svg><span class="f-move">Dolly in</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">2</span><span class="sh">3</span></span><span class="c-size" title="Close-up">CU</span><span class="sp"></span><span class="c-dur">8s</span><span class="c-run"><i>run</i> 0:22</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Dolly in</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">Inside the pipe, a bead of refrigerant in tiny sunglasses grabs a warm orange sparkle from the air.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Sparkle pick-up chime.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:79mm;height:79mm"><svg class="gd" viewBox="0 0 100 100" aria-hidden="true"><path d="M33.33 0V100M66.67 0V100M0 33.3H100M0 66.7H100"/><path class="cx" d="M47 50H53M50 47V53"/></svg><svg class="mv" viewBox="0 0 100 100" aria-hidden="true"><g class="halo"><path fill="none" d="M50 80L50 29"/><path d="M50 20L54.95 29L45.05 29Z"/></g><g class="ln"><path fill="none" d="M50 80L50 29"/><path d="M50 20L54.95 29L45.05 29Z"/></g></svg><span class="f-move">Tilt up</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">2</span><span class="sh">4</span></span><span class="c-size" title="Medium shot">MS</span><span class="sp"></span><span class="c-dur">7s</span><span class="c-run"><i>run</i> 0:29</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Tilt up</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">The bead rides into the compressor. It squeezes, glows red and puffs up.</dd></div><div class="d"><dt class="lb">Dialogue</dt><dd dir="auto">Narrator: Squeeze it, and it gets hotter.</dd></div></dl></div></figure></div><footer class="ft"><span>Frames 1–4 of 6</span><span>This page 0:29</span><span>Running total <b>0:29</b> of 0:42</span></footer></section>
+<section class="sheet theme-classic" style="--pw:297mm;--ph:210mm;--m:9mm;--head:17mm;--foot:6.5mm;--sect:3mm;--gut:4.5mm;--bh:162.5mm;--cols:2;--colw:137.25mm;--cellh:79mm;--fs:8.4pt" aria-label="Page 2"><header class="tb"><div class="tb-main"><h1 class="tb-title" dir="auto">How a heat pump moves warmth</h1><p class="tb-client" dir="auto">Thermo Tales, episode 4</p></div><dl class="tb-meta"><div><dt>Director</dt><dd dir="auto">Lena Sorokina</dd></div><div><dt>Version</dt><dd dir="auto">Animatic 1</dd></div><div><dt>Date</dt><dd dir="auto">9 Mar 2026</dd></div><div><dt>Format</dt><dd dir="auto">1:1</dd></div><div><dt>Runtime</dt><dd dir="auto">0:42</dd></div></dl><div class="tb-page"><span class="pg"><i>Page</i> 2 <i>of</i> 2</span></div></header><div class="stage"><figure class="cell row"><div class="frame" style="width:79mm;height:79mm"><svg class="gd" viewBox="0 0 100 100" aria-hidden="true"><path d="M33.33 0V100M66.67 0V100M0 33.3H100M0 66.7H100"/><path class="cx" d="M47 50H53M50 47V53"/></svg><svg class="mv" viewBox="0 0 100 100" aria-hidden="true"><g class="halo"><rect fill="none" stroke-dasharray="4 4" x="30" y="30" width="40" height="40"/><path fill="none" d="M25 24L17.06 19.76"/><path d="M10 16L19.13 15.88L14.99 23.65Z"/><path fill="none" d="M75 24L82.94 19.76"/><path d="M90 16L85.01 23.65L80.87 15.88Z"/><path fill="none" d="M25 76L17.06 80.24"/><path d="M10 84L14.99 76.35L19.13 84.12Z"/><path fill="none" d="M75 76L82.94 80.24"/><path d="M90 84L80.87 84.12L85.01 76.35Z"/></g><g class="ln"><rect fill="none" stroke-dasharray="4 4" x="30" y="30" width="40" height="40"/><path fill="none" d="M25 24L17.06 19.76"/><path d="M10 16L19.13 15.88L14.99 23.65Z"/><path fill="none" d="M75 24L82.94 19.76"/><path d="M90 16L85.01 23.65L80.87 15.88Z"/><path fill="none" d="M25 76L17.06 80.24"/><path d="M10 84L14.99 76.35L19.13 84.12Z"/><path fill="none" d="M75 76L82.94 80.24"/><path d="M90 84L80.87 84.12L85.01 76.35Z"/></g></svg><span class="f-move">Zoom out</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">3</span><span class="sh">5</span></span><span class="c-size" title="Wide shot">WS</span><span class="sp"></span><span class="c-dur">8s</span><span class="c-run"><i>run</i> 0:37</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Zoom out</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">Indoors, orange sparkles pour from a radiator. The cold lines melt away.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Ukulele resolves.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:79mm;height:79mm"><svg class="gd" viewBox="0 0 100 100" aria-hidden="true"><path d="M33.33 0V100M66.67 0V100M0 33.3H100M0 66.7H100"/><path class="cx" d="M47 50H53M50 47V53"/></svg></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">3</span><span class="sh">6</span></span><span class="c-size" title="Insert">INS</span><span class="sp"></span><span class="c-dur">5s</span><span class="c-run"><i>run</i> 0:42</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Locked off</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">End card: a simple diagram of the loop. Caption: example.com/heat</dd></div><div class="d"><dt class="lb">Dialogue</dt><dd dir="auto">Narrator: Warmth, borrowed and returned.</dd></div></dl></div></figure></div><footer class="ft"><span>Frames 5–6 of 6</span><span>This page 0:13</span><span>Running total <b>0:42</b> of 0:42</span></footer></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.cell').forEach(function(c){var b=c.querySelector('.fitbox');if(!b)return;var s=1;c.style.setProperty('--s','1');while(b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.04)*100)/100;c.style.setProperty('--s',String(s));}if(b.scrollHeight>b.clientHeight+1)bad++;if(s<min)min=s;});document.documentElement.setAttribute('data-minscale',String(min));document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

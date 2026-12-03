@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/storyboard-md/main/schema/storyboard-md.schema.json",
+  "title": "Neon Tide · official video",
+  "client": "Kitt Marlowe",
+  "director": "Salome Adeyemi",
+  "version": "v1",
+  "date": "2 Apr 2026",
+  "format": "4:3",
+  "layout": "grid",
+  "perPage": 9,
+  "blanks": true,
+  "theme": "classic",
+  "paper": "a4",
+  "lang": "en",
+  "shots": [
+    { "scene": 1, "shot": 1, "size": "WS", "move": "dolly-in", "duration": 4, "action": "Empty roller rink, lights off. Kitt stands alone at centre.", "sound": "Heartbeat kick." },
+    { "scene": 1, "shot": 2, "size": "CU", "move": "static", "duration": 3, "action": "Kitt's eyes open. Neon flicks on in them.", "sound": "Synth rise." },
+    { "scene": 1, "shot": 3, "size": "MS", "move": "track-right", "duration": 5, "action": "Kitt skates past mirrored walls.", "dialogue": "V1: Tides in my headlights" },
+    { "scene": 1, "shot": 4, "size": "INS", "move": "static", "duration": 3, "action": "Skate wheels throw sparks.", "sound": "Wheel hiss." },
+    { "scene": 2, "shot": 5, "size": "MCU", "move": "pan-left", "duration": 4, "action": "Dancers fall into line behind Kitt.", "sound": "Snare roll." },
+    { "scene": 2, "shot": 6, "size": "WS", "move": "crane-up", "duration": 6, "action": "Chorus: the rink floods with pink and teal light.", "dialogue": "Chorus: Carry me out" },
+    { "scene": 2, "shot": 7, "size": "ECU", "move": "zoom-in", "duration": 3, "action": "Glitter on a cheek, mid-spin." },
+    { "scene": 2, "shot": 8, "size": "OTS", "move": "handheld", "duration": 4, "action": "Kitt and a dancer trade lines, close and shaky.", "dialogue": "Don't let go." },
+    { "scene": 3, "shot": 9, "size": "MS", "move": "arc-right", "duration": 5, "action": "The camera circles Kitt as the floor turns to water.", "sound": "Cymbal wash." },
+    { "scene": 3, "shot": 10, "size": "CU", "move": "tilt-down", "duration": 3, "action": "A reflection shatters in the water." },
+    { "scene": 3, "shot": 11, "size": "WS", "move": "dolly-out", "duration": 6, "action": "Lights drop. Kitt stands alone again, smiling.", "sound": "Final chord rings out." }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Storyboard social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&amp;family=Instrument+Sans:wght@500;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #0c0d11; color: #fff; font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; position: relative; }
+  .thirds { position: absolute; inset: 0;
+    background:
+      linear-gradient(90deg, transparent 426px, #23262e 426px, #23262e 427px, transparent 427px),
+      linear-gradient(90deg, transparent 853px, #23262e 853px, #23262e 854px, transparent 854px),
+      linear-gradient(0deg, transparent 213px, #23262e 213px, #23262e 214px, transparent 214px),
+      linear-gradient(0deg, transparent 426px, #23262e 426px, #23262e 427px, transparent 427px); }
+  .vf { position: absolute; inset: 26px; --c: rgba(255,255,255,.6);
+    background:
+      linear-gradient(var(--c), var(--c)) top left / 40px 3px no-repeat, linear-gradient(var(--c), var(--c)) top left / 3px 40px no-repeat,
+      linear-gradient(var(--c), var(--c)) top right / 40px 3px no-repeat, linear-gradient(var(--c), var(--c)) top right / 3px 40px no-repeat,
+      linear-gradient(var(--c), var(--c)) bottom left / 40px 3px no-repeat, linear-gradient(var(--c), var(--c)) bottom left / 3px 40px no-repeat,
+      linear-gradient(var(--c), var(--c)) bottom right / 40px 3px no-repeat, linear-gradient(var(--c), var(--c)) bottom right / 3px 40px no-repeat; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .name { font: 700 24px/1 "JetBrains Mono", ui-monospace, Menlo, monospace; color: #ff4d1f; display: flex; align-items: center; gap: 12px; }
+  .dot { width: 16px; height: 16px; border-radius: 50%; background: #ff4d1f; box-shadow: 0 0 0 6px rgba(255,77,31,.25); }
+  h1 { font-family: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif; font-weight: 900; font-size: 124px; line-height: .86; text-transform: uppercase; letter-spacing: .005em; }
+  p { font-size: 31px; line-height: 1.28; color: #c4c9d2; max-width: 560px; font-weight: 500; }
+  .tags { font: 700 18px/1 "JetBrains Mono", ui-monospace, Menlo, monospace; display: flex; gap: 14px; margin-top: 6px; text-transform: uppercase; letter-spacing: .08em; }
+  .tags span { border: 2px solid #3b404c; padding: 9px 12px; color: #d6dae1; }
+  .shot { position: absolute; width: 470px; background: #fff; box-shadow: 0 0 0 1px rgba(255,255,255,.18), 0 30px 60px rgba(0,0,0,.6); }
+  .a { right: -60px; top: 30px; width: 420px; transform: rotate(4deg); }
+  .b { right: 150px; top: 196px; width: 400px; transform: rotate(-3deg); }
+  .c { right: -6px; top: 352px; width: 340px; transform: rotate(2deg); }
+</style>
+</head>
+<body>
+  <div class="thirds"></div>
+  <div class="vf"></div>
+  <div class="copy">
+    <div class="name"><span class="dot"></span>storyboard-md</div>
+    <h1>Storyboard</h1>
+    <p>Turn a shot list into storyboard sheets for film, ads and animation.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="shot a" src="../../site/shots/ex-short-film-opening.jpg" alt="">
+  <img class="shot b" src="../../site/shots/ex-cafe-ad.jpg" alt="">
+  <img class="shot c" src="../../site/shots/ex-product-unboxing.jpg" alt="">
+</body>
+</html>

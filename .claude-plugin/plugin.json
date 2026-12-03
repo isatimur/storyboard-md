@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "storyboard-md",
+  "displayName": "Storyboard",
+  "version": "0.1.0",
+  "description": "Turn a shot list into storyboard sheets for film, ads and animation. Print-ready sheets in five themes. Install: /plugin marketplace add isatimur/storyboard-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/storyboard-md/",
+  "repository": "https://github.com/isatimur/storyboard-md",
+  "license": "MIT",
+  "keywords": ["storyboard", "shot-list", "film", "video", "print", "agent-skill", "claude-code", "claude-skill"]
+}

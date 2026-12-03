@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storyboard · Turn a shot list into storyboard sheets for film, ads and animation.</title>
+<meta name="description" content="Turn a shot list into storyboard sheets for film, ads and animation. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/storyboard-md/">
+<meta name="theme-color" content="#0c0d11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Storyboard">
+<meta property="og:description" content="Turn a shot list into storyboard sheets for film, ads and animation.">
+<meta property="og:url" content="https://isatimur.github.io/storyboard-md/">
+<meta property="og:image" content="https://isatimur.github.io/storyboard-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Storyboard: Turn a shot list into storyboard sheets for film, ads and animation.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=Instrument+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="storyboard-md home"><span class="rec" aria-hidden="true"></span>storyboard-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/storyboard-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="vf" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="tc eyebrow">Agent skill · 00:00:30:00</p>
+        <h1>Turn a shot list into <em>storyboard</em> sheets for film, ads and animation.</h1>
+        <p class="lede">Tell your coding agent the shots. It writes a small JSON file, checks it, and renders print-ready sheets with frames, camera arrows, timings and a running total. Print them, or sketch straight into the frames.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/storyboard-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/storyboard-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-a" href="examples/cafe-ad-clean.html"><img src="shots/ex-cafe-ad.jpg" width="1686" height="1191" alt="A storyboard sheet in the clean theme: six 16:9 frames with orange camera arrows, shot sizes and a running time"></a>
+        <a class="sheet sheet-b" href="examples/short-film-opening-noir.html"><img src="shots/ex-short-film-opening.jpg" width="1686" height="1191" alt="A storyboard sheet in the noir theme: three wide 2.39:1 frames on black, with the notes beside each frame"></a>
+        <a class="sheet sheet-c" href="examples/product-unboxing-social.html"><img src="shots/ex-product-unboxing.jpg" width="1686" height="1191" alt="A storyboard sheet in the social theme: four tall 9:16 frames with pink arrows and coloured labels"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title" class="vh">What it does</h2>
+      <ul>
+        <li><b data-n="01">Five formats</b>16:9, 2.39:1, 9:16, 1:1 and 4:3. Two to nine frames a page, in a grid or in rows.</li>
+        <li><b data-n="02">Camera arrows</b>Pan, tilt, dolly, track, zoom, crane, arc and handheld, drawn on the frame.</li>
+        <li><b data-n="03">Every shot noted</b>Scene and shot number, size, duration, action, dialogue and sound.</li>
+        <li><b data-n="04">Time adds up</b>A running total on every shot and every page. A title block with “Page x of y”.</li>
+        <li><b data-n="05">Nothing to install</b>One Node script. A4 or US Letter, landscape. Escaped text. Right-to-left pages.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <span class="tc label">01 — How it works</span>
+      <h2 id="how-title">Three steps from idea to sheet</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="n" aria-hidden="true">1</span>
+          <h3>Describe the shots</h3>
+          <p>Tell your agent the story in plain words, or paste a shot list. It asks only for what is missing.</p>
+          <p class="quote">“Storyboard a 30-second ad for a corner café. Eight shots, 16:9. A cyclist stops for a coffee at dawn.”</p>
+        </li>
+        <li class="step">
+          <span class="n" aria-hidden="true">2</span>
+          <h3>The agent writes JSON</h3>
+          <p>One entry per shot. It validates the file and fixes every problem before it renders.</p>
+          <p class="quote"><span class="k">"size"</span>: "WS",
+<span class="k">"move"</span>: "dolly-in",
+<span class="k">"duration"</span>: 4,
+<span class="k">"action"</span>: "Dawn on a quiet
+  high street. A shutter
+  rolls up."</p>
+        </li>
+        <li class="step">
+          <span class="n" aria-hidden="true">3</span>
+          <h3>Pick a theme, print</h3>
+          <p>You see page one in three themes, then get one HTML file. Print it, save a PDF, or sketch in the frames.</p>
+          <img src="shots/theme-clean.jpg" width="1686" height="1191" loading="lazy" alt="Page one of the café ad storyboard in the clean theme">
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <span class="tc label">02 — Themes</span>
+      <h2 id="themes-title">One shot list, five looks</h2>
+      <p class="section-lede">The same café ad in every theme. Each theme has its own type, colour and layout details. Every image is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a class="shot" href="examples/cafe-ad-classic.html"><img src="shots/theme-classic.jpg" width="1686" height="1191" loading="lazy" alt="Classic theme: a boxed title block, black shot strips, typewriter notes and red arrows on white"></a>
+          <figcaption><b>classic</b>A studio production sheet. Condensed capitals, typewriter notes, red arrows.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/cafe-ad-pencil.html"><img src="shots/theme-pencil.jpg" width="1686" height="1191" loading="lazy" alt="Pencil theme: hand lettering, scene bubbles, blue-pencil guides and red-pencil arrows on grey paper"></a>
+          <figcaption><b>pencil</b>An animator’s board. Hand lettering, blue-pencil guides, red arrows.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/cafe-ad-clean.html"><img src="shots/theme-clean.jpg" width="1686" height="1191" loading="lazy" alt="Clean theme: soft rounded frames, teal labels and orange arrows on white"></a>
+          <figcaption><b>clean</b>An agency board. Soft frames, teal labels, orange arrows.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/cafe-ad-noir.html"><img src="shots/theme-noir.jpg" width="1686" height="1191" loading="lazy" alt="Noir theme: a black page with a Didone italic title, brass numerals and amber arrows"></a>
+          <figcaption><b>noir</b>A film board on black. Didone title, brass numerals, amber arrows.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/cafe-ad-social.html"><img src="shots/theme-social.jpg" width="1686" height="1191" loading="lazy" alt="Social theme: wide display type, pink, lemon and aqua pills and hard-shadow frames"></a>
+          <figcaption><b>social</b>A vertical-video board. Chunky pills, hard shadows, pink arrows.</figcaption>
+        </figure>
+        <div class="make">
+          <b>Want a sixth?</b>
+          <p>A theme is one small file. Copy one, change the type and colour, and add it to the list.</p>
+          <a href="https://github.com/isatimur/storyboard-md/blob/main/CONTRIBUTING.md">How to add a theme</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="dark" aria-labelledby="examples-title">
+    <div class="wrap">
+      <span class="tc label">03 — Examples</span>
+      <h2 id="examples-title">Five boards, all invented</h2>
+      <p class="section-lede">Fictional projects, with invented people and brands. Each one is in the repository as a JSON file you can copy.</p>
+      <ul class="examples">
+        <li class="ex">
+          <a class="thumb" href="examples/cafe-ad-clean.html"><img src="shots/ex-cafe-ad.jpg" width="1686" height="1191" loading="lazy" alt="Page one of the café ad board: six frames in a grid"></a>
+          <div>
+            <h3>30-second café ad</h3>
+            <p>Eight shots for a dawn coffee spot. Six frames a page, with blank frames to sketch in on the last page.</p>
+            <ul class="meta"><li>16:9</li><li>grid</li><li>8 shots</li><li>2 pages</li><li>0:30</li></ul>
+          </div>
+          <a class="open" href="examples/cafe-ad-clean.html">Open the sheet</a>
+        </li>
+        <li class="ex">
+          <a class="thumb" href="examples/short-film-opening-noir.html"><img src="shots/ex-short-film-opening.jpg" width="1686" height="1191" loading="lazy" alt="Page one of the short-film board: three wide frames, notes beside each"></a>
+          <div>
+            <h3>Short-film opening</h3>
+            <p>Six shots on an estuary pier. Wide cinema frames, with the notes in rows beside each frame.</p>
+            <ul class="meta"><li>2.39:1</li><li>rows</li><li>6 shots</li><li>2 pages</li><li>0:40</li></ul>
+          </div>
+          <a class="open" href="examples/short-film-opening-noir.html">Open the sheet</a>
+        </li>
+        <li class="ex">
+          <a class="thumb" href="examples/product-unboxing-social.html"><img src="shots/ex-product-unboxing.jpg" width="1686" height="1191" loading="lazy" alt="Page one of the unboxing board: four tall vertical frames"></a>
+          <div>
+            <h3>Product unboxing</h3>
+            <p>Eight beats for a vertical video. Four tall frames a page, each with its hook line and sound cue.</p>
+            <ul class="meta"><li>9:16</li><li>grid</li><li>8 shots</li><li>2 pages</li><li>0:25</li></ul>
+          </div>
+          <a class="open" href="examples/product-unboxing-social.html">Open the sheet</a>
+        </li>
+        <li class="ex">
+          <a class="thumb" href="examples/animated-explainer-pencil.html"><img src="shots/ex-animated-explainer.jpg" width="1686" height="1191" loading="lazy" alt="Page one of the explainer board: four square frames with notes beside each"></a>
+          <div>
+            <h3>Animated explainer</h3>
+            <p>Six square frames that follow a bead of refrigerant through a heat pump, with the narrator’s lines.</p>
+            <ul class="meta"><li>1:1</li><li>rows</li><li>6 shots</li><li>2 pages</li><li>0:42</li></ul>
+          </div>
+          <a class="open" href="examples/animated-explainer-pencil.html">Open the sheet</a>
+        </li>
+        <li class="ex">
+          <a class="thumb" href="examples/music-video-classic.html"><img src="shots/ex-music-video.jpg" width="1686" height="1191" loading="lazy" alt="Page one of the music video board: nine small 4:3 frames"></a>
+          <div>
+            <h3>Music video</h3>
+            <p>Eleven shots in a roller rink. Nine small frames a page, so the whole chorus sits on one sheet.</p>
+            <ul class="meta"><li>4:3</li><li>grid</li><li>11 shots</li><li>2 pages</li><li>0:46</li></ul>
+          </div>
+          <a class="open" href="examples/music-video-classic.html">Open the sheet</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <span class="tc label">04 — Install</span>
+      <h2 id="install-title">Add it to your agent</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/storyboard-md
+/plugin install storyboard-md@storyboard-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/storyboard-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/storyboard-md render storyboard.json --out storyboard.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="rec" aria-hidden="true"></span>storyboard-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/storyboard-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

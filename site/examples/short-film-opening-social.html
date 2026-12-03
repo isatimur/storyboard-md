@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Ferry · Opening</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&amp;family=Figtree:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--pw:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cfd2d0;display:flex;flex-direction:column;align-items:center;gap:30px;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--pw);height:var(--ph);padding:var(--m);display:flex;flex-direction:column;gap:var(--sect);overflow:hidden;
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.2);overflow-wrap:anywhere}
+.tb{flex:none;height:var(--head);display:flex;align-items:stretch;justify-content:space-between;gap:6mm;min-width:0}
+.tb-main{min-width:0;display:flex;flex-direction:column;justify-content:center}
+.tb-title{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tb-meta{display:flex;align-items:center;gap:5mm;flex-wrap:nowrap;min-width:0}
+.tb-meta>div{min-width:0}
+.tb-meta dt,.tb-meta dd{white-space:nowrap}
+.tb-page{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;flex:none;white-space:nowrap}
+.stage{flex:none;height:var(--bh);display:grid;justify-content:center;align-content:start;
+  grid-template-columns:repeat(var(--cols),var(--colw));grid-auto-rows:var(--cellh);gap:var(--gut)}
+.ft{flex:none;height:var(--foot);display:flex;align-items:center;justify-content:space-between;gap:6mm;white-space:nowrap}
+.cell{min-width:0;min-height:0;display:flex;flex-direction:column;font-size:calc(var(--fs) * var(--s, 1))}
+.cell.row{flex-direction:row;gap:4mm}
+.c-head{flex:none;display:flex;align-items:center;gap:1.6mm;white-space:nowrap;overflow:hidden}
+.c-head>*{flex:none}
+.c-head .sp{flex:1 1 0;min-width:0}
+.cell:not(.row)>.c-head{height:5.5mm}
+.frame{position:relative;flex:none;overflow:hidden;align-self:center}
+.row>.frame{align-self:flex-start}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden}
+.f-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mv .halo,.mv .ln{stroke-linecap:round;stroke-linejoin:round}
+.mv .halo{color:var(--halo);stroke:currentColor;fill:currentColor;stroke-width:5.4px}
+.mv .ln{color:var(--arrow);stroke:currentColor;fill:currentColor;stroke-width:2.3px}
+.gd path{fill:none;stroke:var(--guide);stroke-width:.45px;stroke-dasharray:1.6 1.6}
+.gd .cx{stroke-dasharray:none;stroke-width:.6px}
+.f-move{position:absolute;white-space:nowrap}
+.cap,.side{min-height:0;overflow:hidden}
+.cap{flex:1 1 auto}
+.side{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+.cap p,.nt>div{white-space:pre-line}
+.cap p+p,.nt>div+div{margin-top:.28em}
+.lb{display:inline-block;margin-inline-end:.45em;font-style:normal}
+.nt{flex:1;min-height:0;overflow:hidden}
+.nt dt{display:block}
+.blank .ruled{display:block;border-bottom:.2mm solid var(--guide);height:3.4mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:10px}
+.preview .sheet{zoom:.5}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+@media print{
+  html,body{width:var(--pw)}
+  body{background:none;padding:0;display:block}
+  .sheet{box-shadow:none;margin:0;break-after:page;page-break-after:always}
+  .sheet:last-of-type{break-after:auto;page-break-after:auto}
+}
+
+.theme-social{background:#fff;background-image:radial-gradient(circle,#ffd3e5 .3mm,transparent .38mm);background-size:5mm 5mm;color:#15121f;font-family:"Figtree","Avenir Next",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#fff;--arrow:#ff2e88;--guide:#ffb5d3}
+.theme-social .tb{align-items:center}
+.theme-social .tb-main{flex:1}
+.theme-social .tb-title{font-family:"Unbounded","Figtree",sans-serif;font-weight:800;font-size:15.5pt;line-height:1.2;letter-spacing:-.01em;text-transform:uppercase}
+.theme-social .tb-client{display:inline-block;align-self:flex-start;background:#ffe14d;border:.35mm solid #15121f;border-radius:99mm;font-size:7.4pt;font-weight:700;padding:.2mm 2.6mm;margin-top:.8mm}
+.theme-social .tb-meta{gap:2.2mm}
+.theme-social .tb-meta>div{background:#fff;border:.35mm solid #15121f;border-radius:2mm;padding:1mm 2.6mm;box-shadow:.7mm .7mm 0 #15121f}
+.theme-social .tb-meta dt{font-size:5.6pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ff2e88}
+.theme-social .tb-meta dd{font-size:9pt;font-weight:700}
+.theme-social .tb-page{margin-inline-start:1mm}
+.theme-social .pg{background:#ff2e88;color:#fff;border:.35mm solid #15121f;border-radius:99mm;font-family:"Unbounded",sans-serif;font-weight:700;font-size:9.5pt;padding:1.6mm 4.4mm;box-shadow:.8mm .8mm 0 #15121f}
+.theme-social .pg i{font-style:normal;font-weight:500;font-size:.72em;text-transform:uppercase;letter-spacing:.06em}
+.theme-social .c-head{gap:1.4mm;font-size:1.02em;padding-inline-end:1.4mm}
+.theme-social .c-no{background:#ffe14d;border:.3mm solid #15121f;border-radius:99mm;font-family:"Unbounded",sans-serif;font-weight:700;font-size:.9em;padding:.2mm 2mm;line-height:1.5}
+.theme-social .c-no .sc::after{content:"·";margin:0 .8mm}
+.theme-social .c-size{background:#34e0d0;border:.3mm solid #15121f;border-radius:99mm;font-weight:700;padding:0 1.8mm;line-height:1.5;font-size:.88em}
+.theme-social .c-size small{display:none}
+.theme-social .c-dur{font-family:"Unbounded",sans-serif;font-weight:700;font-size:.88em}
+.theme-social .c-run{color:#6a6577;font-weight:500;font-size:.9em}
+.theme-social .c-run i{font-style:normal;font-size:.74em;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-inline-end:.6mm}
+.theme-social .row>.side>.c-head{margin-bottom:2mm;flex-wrap:nowrap}
+.theme-social .row>.side>.c-head .c-size small{display:inline;font-weight:500}
+.theme-social .nt .m dd{color:#ff2e88;font-weight:700}
+.theme-social .frame{background:#fffbe3;border:.5mm solid #15121f;border-radius:2.6mm;box-shadow:1.4mm 1.4mm 0 #ff2e88}
+.theme-social .cell:not(.row) .frame{margin:.6mm 1.4mm 0 0}
+.theme-social .f-move{inset-inline-start:2mm;top:2mm;background:#ff2e88;color:#fff;border:.25mm solid #15121f;border-radius:99mm;font-weight:700;font-size:.8em;padding:.2mm 2mm}
+.theme-social .cap{margin-top:2.4mm;line-height:1.28}
+.theme-social .cap .a{font-weight:500}
+.theme-social .cap .s{color:#5d5870}
+.theme-social .lb{font-size:.66em;font-weight:700;letter-spacing:.08em;background:#15121f;color:#fff;border-radius:.8mm;padding:.1mm 1mm;margin-inline-end:1.2mm;font-style:normal;vertical-align:.1em}
+.theme-social .nt{line-height:1.32}
+.theme-social .nt>div{display:grid;grid-template-columns:16mm 1fr;column-gap:2mm;padding:1mm 0;align-items:start}
+.theme-social .nt .lb{justify-self:start;margin:0}
+.theme-social .nt dd{min-width:0;font-weight:500}
+.theme-social .ft{font-size:7.4pt;font-weight:500;color:#5d5870;padding-top:.6mm}
+.theme-social .ft b{font-family:"Unbounded",sans-serif;font-weight:700;color:#15121f;font-size:.95em}
+
+</style>
+</head>
+<body>
+<section class="sheet theme-social" style="--pw:297mm;--ph:210mm;--m:9mm;--head:17mm;--foot:6.5mm;--sect:3mm;--gut:4.5mm;--bh:162.5mm;--cols:1;--colw:279mm;--cellh:51.17mm;--fs:9.4pt" aria-label="Page 1"><header class="tb"><div class="tb-main"><h1 class="tb-title" dir="auto">The Last Ferry · Opening</h1><p class="tb-client" dir="auto">Short film, draft two</p></div><dl class="tb-meta"><div><dt>Director</dt><dd dir="auto">Tomasz Verhoeven</dd></div><div><dt>Version</dt><dd dir="auto">Draft 2</dd></div><div><dt>Date</dt><dd dir="auto">5 Mar 2026</dd></div><div><dt>Format</dt><dd dir="auto">2.39:1</dd></div><div><dt>Runtime</dt><dd dir="auto">0:40</dd></div></dl><div class="tb-page"><span class="pg"><i>Page</i> 1 <i>of</i> 2</span></div></header><div class="stage"><figure class="cell row"><div class="frame" style="width:122.29mm;height:51.17mm"><svg class="gd" viewBox="0 0 239 100" aria-hidden="true"><path d="M79.67 0V100M159.33 0V100M0 33.3H239M0 66.7H239"/><path class="cx" d="M116.5 50H122.5M119.5 47V53"/></svg><svg class="mv" viewBox="0 0 239 100" aria-hidden="true"><g class="halo"><path fill="none" stroke-dasharray="6 5" d="M205.54 16L205.54 75"/><path d="M205.54 84L200.59 75L210.49 75Z"/><path fill="none" d="M191.2 16H219.88"/></g><g class="ln"><path fill="none" stroke-dasharray="6 5" d="M205.54 16L205.54 75"/><path d="M205.54 84L200.59 75L210.49 75Z"/><path fill="none" d="M191.2 16H219.88"/></g></svg><span class="f-move">Crane down</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">1</span><span class="sh">1</span></span><span class="c-size" title="Aerial">AER<small> Aerial</small></span><span class="sp"></span><span class="c-dur">8s</span><span class="c-run"><i>run</i> 0:08</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Crane down</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">Fog over a grey estuary. One ferry light drifts toward a small wooden pier.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Foghorn. Low tide wash.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:122.29mm;height:51.17mm"><svg class="gd" viewBox="0 0 239 100" aria-hidden="true"><path d="M79.67 0V100M159.33 0V100M0 33.3H239M0 66.7H239"/><path class="cx" d="M116.5 50H122.5M119.5 47V53"/></svg></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">1</span><span class="sh">2</span></span><span class="c-size" title="Wide shot">WS<small> Wide shot</small></span><span class="sp"></span><span class="c-dur">5s</span><span class="c-run"><i>run</i> 0:13</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Locked off</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">The pier at dawn. Nora, sixties, in a yellow coat, reads a paper timetable.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Gulls. A rope creaks.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:122.29mm;height:51.17mm"><svg class="gd" viewBox="0 0 239 100" aria-hidden="true"><path d="M79.67 0V100M159.33 0V100M0 33.3H239M0 66.7H239"/><path class="cx" d="M116.5 50H122.5M119.5 47V53"/></svg><svg class="mv" viewBox="0 0 239 100" aria-hidden="true"><g class="halo"><path fill="none" d="M119.5 80L119.5 29"/><path d="M119.5 20L124.45 29L114.55 29Z"/></g><g class="ln"><path fill="none" d="M119.5 80L119.5 29"/><path d="M119.5 20L124.45 29L114.55 29Z"/></g></svg><span class="f-move">Tilt up</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">1</span><span class="sh">3</span></span><span class="c-size" title="Close-up">CU<small> Close-up</small></span><span class="sp"></span><span class="c-dur">6s</span><span class="c-run"><i>run</i> 0:19</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Tilt up</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">Her hands fold the timetable into a small square. She looks up.</dd></div><div class="d"><dt class="lb">Dialogue</dt><dd dir="auto">(low) Late again.</dd></div></dl></div></figure></div><footer class="ft"><span>Frames 1–3 of 6</span><span>This page 0:19</span><span>Running total <b>0:19</b> of 0:40</span></footer></section>
+<section class="sheet theme-social" style="--pw:297mm;--ph:210mm;--m:9mm;--head:17mm;--foot:6.5mm;--sect:3mm;--gut:4.5mm;--bh:162.5mm;--cols:1;--colw:279mm;--cellh:51.17mm;--fs:9.4pt" aria-label="Page 2"><header class="tb"><div class="tb-main"><h1 class="tb-title" dir="auto">The Last Ferry · Opening</h1><p class="tb-client" dir="auto">Short film, draft two</p></div><dl class="tb-meta"><div><dt>Director</dt><dd dir="auto">Tomasz Verhoeven</dd></div><div><dt>Version</dt><dd dir="auto">Draft 2</dd></div><div><dt>Date</dt><dd dir="auto">5 Mar 2026</dd></div><div><dt>Format</dt><dd dir="auto">2.39:1</dd></div><div><dt>Runtime</dt><dd dir="auto">0:40</dd></div></dl><div class="tb-page"><span class="pg"><i>Page</i> 2 <i>of</i> 2</span></div></header><div class="stage"><figure class="cell row"><div class="frame" style="width:122.29mm;height:51.17mm"><svg class="gd" viewBox="0 0 239 100" aria-hidden="true"><path d="M79.67 0V100M159.33 0V100M0 33.3H239M0 66.7H239"/><path class="cx" d="M116.5 50H122.5M119.5 47V53"/></svg><svg class="mv" viewBox="0 0 239 100" aria-hidden="true"><g class="halo"><path fill="none" d="M47.8 50L182.2 50"/><path d="M191.2 50L182.2 54.95L182.2 45.05Z"/></g><g class="ln"><path fill="none" d="M47.8 50L182.2 50"/><path d="M191.2 50L182.2 54.95L182.2 45.05Z"/></g></svg><span class="f-move">Pan right</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">1</span><span class="sh">4</span></span><span class="c-size" title="Over the shoulder">OTS<small> Over the shoulder</small></span><span class="sp"></span><span class="c-dur">4s</span><span class="c-run"><i>run</i> 0:23</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Pan right</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">Over Nora&#39;s shoulder, the ferry noses in. The deck is empty.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Engine idles. Water slaps the hull.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:122.29mm;height:51.17mm"><svg class="gd" viewBox="0 0 239 100" aria-hidden="true"><path d="M79.67 0V100M159.33 0V100M0 33.3H239M0 66.7H239"/><path class="cx" d="M116.5 50H122.5M119.5 47V53"/></svg><svg class="mv" viewBox="0 0 239 100" aria-hidden="true"><g class="halo"><path fill="none" d="M38.24 85L80.64 60.5"/><path d="M88.43 56L83.11 64.79L78.16 56.22Z"/><path fill="none" d="M200.76 85L158.36 60.5"/><path d="M150.57 56L160.84 56.22L155.89 64.79Z"/></g><g class="ln"><path fill="none" d="M38.24 85L80.64 60.5"/><path d="M88.43 56L83.11 64.79L78.16 56.22Z"/><path fill="none" d="M200.76 85L158.36 60.5"/><path d="M150.57 56L160.84 56.22L155.89 64.79Z"/></g></svg><span class="f-move">Dolly in</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">2</span><span class="sh">5</span></span><span class="c-size" title="Medium shot">MS<small> Medium shot</small></span><span class="sp"></span><span class="c-dur">7s</span><span class="c-run"><i>run</i> 0:30</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Dolly in</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">Nora steps aboard. A radio on the rail plays an old song, half lost in static.</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Radio hum. The song fades up.</dd></div></dl></div></figure><figure class="cell row"><div class="frame" style="width:122.29mm;height:51.17mm"><svg class="gd" viewBox="0 0 239 100" aria-hidden="true"><path d="M79.67 0V100M159.33 0V100M0 33.3H239M0 66.7H239"/><path class="cx" d="M116.5 50H122.5M119.5 47V53"/></svg><svg class="mv" viewBox="0 0 239 100" aria-hidden="true"><g class="halo"><path fill="none" d="M47.8 50L62.14 43L78.87 57L95.6 43L112.33 57L129.06 43L145.79 57L162.52 43L176.86 57L191.2 50"/></g><g class="ln"><path fill="none" d="M47.8 50L62.14 43L78.87 57L95.6 43L112.33 57L129.06 43L145.79 57L162.52 43L176.86 57L191.2 50"/></g></svg><span class="f-move">Handheld</span></div><div class="side fitbox"><div class="c-head"><span class="c-no"><span class="sc">2</span><span class="sh">6</span></span><span class="c-size" title="Point of view">POV<small> Point of view</small></span><span class="sp"></span><span class="c-dur">10s</span><span class="c-run"><i>run</i> 0:40</span></div><dl class="nt"><div class="m"><dt class="lb">Camera</dt><dd>Handheld</dd></div><div class="a"><dt class="lb">Action</dt><dd dir="auto">From the wheelhouse window, Nora looks back. A second figure waits on the pier, one hand raised.</dd></div><div class="d"><dt class="lb">Dialogue</dt><dd dir="auto">Wait for me!</dd></div><div class="s"><dt class="lb">Sound</dt><dd dir="auto">Song swells over the engine.</dd></div></dl></div></figure></div><footer class="ft"><span>Frames 4–6 of 6</span><span>This page 0:21</span><span>Running total <b>0:40</b> of 0:40</span></footer></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.cell').forEach(function(c){var b=c.querySelector('.fitbox');if(!b)return;var s=1;c.style.setProperty('--s','1');while(b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.04)*100)/100;c.style.setProperty('--s',String(s));}if(b.scrollHeight>b.clientHeight+1)bad++;if(s<min)min=s;});document.documentElement.setAttribute('data-minscale',String(min));document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/storyboard-md/main/schema/storyboard-md.schema.json",
+  "title": "Pocket Lamp unboxing · vertical",
+  "client": "Glowbee demo brand",
+  "director": "Rafa Linden",
+  "version": "v2",
+  "date": "20 Feb 2026",
+  "format": "9:16",
+  "layout": "grid",
+  "perPage": 4,
+  "theme": "social",
+  "paper": "a4",
+  "lang": "en",
+  "shots": [
+    {
+      "shot": 1,
+      "size": "CU",
+      "move": "static",
+      "duration": 2,
+      "action": "A box drops into frame on a desk. A hand slaps the lid.",
+      "dialogue": "Wait for the glow.",
+      "sound": "Thump. Beat starts."
+    },
+    {
+      "shot": 2,
+      "size": "MS",
+      "move": "tilt-down",
+      "duration": 3,
+      "action": "The hand slides off the sleeve. Yellow tissue paper inside.",
+      "sound": "Paper rustle."
+    },
+    {
+      "shot": 3,
+      "size": "INS",
+      "move": "static",
+      "duration": 3,
+      "action": "Pull the tab. The lamp lifts out in one piece.",
+      "sound": "Soft pop."
+    },
+    {
+      "shot": 4,
+      "size": "CU",
+      "move": "zoom-in",
+      "duration": 4,
+      "action": "The base: a ring of magnets, turned toward the lens.",
+      "dialogue": "It clicks onto anything metal."
+    },
+    {
+      "shot": 5,
+      "size": "MS",
+      "move": "track-right",
+      "duration": 3,
+      "action": "The lamp snaps onto a shelf rail. The hand lets go.",
+      "sound": "Magnet click."
+    },
+    {
+      "shot": 6,
+      "size": "CU",
+      "move": "static",
+      "duration": 3,
+      "action": "A finger taps the switch. Warm light fills the frame.",
+      "sound": "Soft chime."
+    },
+    {
+      "shot": 7,
+      "size": "WS",
+      "move": "dolly-out",
+      "duration": 4,
+      "action": "The dark room warms up. A plant on the shelf glows green.",
+      "dialogue": "Okay, that is cosy."
+    },
+    {
+      "shot": 8,
+      "size": "INS",
+      "move": "static",
+      "duration": 3,
+      "action": "End card: Pocket Lamp. Link in bio.",
+      "sound": "Beat drops out."
+    }
+  ]
+}

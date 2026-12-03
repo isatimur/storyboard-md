@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/storyboard-md/main/schema/storyboard-md.schema.json",
+  "title": "The Last Ferry · Opening",
+  "client": "Short film, draft two",
+  "director": "Tomasz Verhoeven",
+  "version": "Draft 2",
+  "date": "5 Mar 2026",
+  "format": "2.39:1",
+  "layout": "rows",
+  "perPage": 3,
+  "theme": "noir",
+  "paper": "a4",
+  "lang": "en",
+  "shots": [
+    {
+      "scene": 1,
+      "shot": 1,
+      "size": "AER",
+      "move": "crane-down",
+      "duration": 8,
+      "action": "Fog over a grey estuary. One ferry light drifts toward a small wooden pier.",
+      "sound": "Foghorn. Low tide wash."
+    },
+    {
+      "scene": 1,
+      "shot": 2,
+      "size": "WS",
+      "move": "static",
+      "duration": 5,
+      "action": "The pier at dawn. Nora, sixties, in a yellow coat, reads a paper timetable.",
+      "sound": "Gulls. A rope creaks."
+    },
+    {
+      "scene": 1,
+      "shot": 3,
+      "size": "CU",
+      "move": "tilt-up",
+      "duration": 6,
+      "action": "Her hands fold the timetable into a small square. She looks up.",
+      "dialogue": "(low) Late again."
+    },
+    {
+      "scene": 1,
+      "shot": 4,
+      "size": "OTS",
+      "move": "pan-right",
+      "duration": 4,
+      "action": "Over Nora's shoulder, the ferry noses in. The deck is empty.",
+      "sound": "Engine idles. Water slaps the hull."
+    },
+    {
+      "scene": 2,
+      "shot": 5,
+      "size": "MS",
+      "move": "dolly-in",
+      "duration": 7,
+      "action": "Nora steps aboard. A radio on the rail plays an old song, half lost in static.",
+      "sound": "Radio hum. The song fades up."
+    },
+    {
+      "scene": 2,
+      "shot": 6,
+      "size": "POV",
+      "move": "handheld",
+      "duration": 10,
+      "action": "From the wheelhouse window, Nora looks back. A second figure waits on the pier, one hand raised.",
+      "dialogue": "Wait for me!",
+      "sound": "Song swells over the engine."
+    }
+  ]
+}
