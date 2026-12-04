@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { validate } from './lib/validate.mjs';
 import { renderBoard, renderPreview, resolve } from './lib/render.mjs';
 import { PAPERS, PAPER_IDS, DEFAULT_PAPER } from './lib/papers.mjs';
-import { FORMAT_IDS, LAYOUTS, PER_PAGE, SIZE_IDS, MOVE_IDS } from './lib/vocab.mjs';
+import { ART_MODES, FORMAT_IDS, LAYOUTS, PER_PAGE, SIZE_IDS, MOVE_IDS } from './lib/vocab.mjs';
 import { THEMES, THEME_IDS, DEFAULT_THEME } from './themes/index.mjs';
 
 export const VERSION = '0.1.0';
@@ -19,7 +19,8 @@ const HELP = `storyboard-md ${VERSION}: a shot list to print-ready storyboard sh
 Usage:
   storyboard-md validate <board.json>
   storyboard-md render   <board.json> [--theme <id>] [--paper a4|letter] [--format 16:9] [--layout grid|rows]
-                                      [--per-page 2-9] [--out board.html]
+                                      [--per-page 2-9] [--art auto|none]
+                                      [--out board.html]
   storyboard-md preview  <board.json> [--themes a,b,c] [--paper a4|letter] [--out previews.html]
   storyboard-md pdf      <board.html> [--out board.pdf]      (needs Playwright)
   storyboard-md themes
@@ -138,6 +139,7 @@ export async function run(argv = process.argv.slice(2)) {
         format: option(args.format, FORMAT_IDS, 'format'),
         layout: option(args.layout, LAYOUTS, 'layout'),
         perPage: perPage(args['per-page']),
+        art: option(args.art, ART_MODES, 'art'),
         webfonts,
       };
       const out = typeof args.out === 'string' ? args.out : nextTo(file, '.html');

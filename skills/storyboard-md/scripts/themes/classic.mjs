@@ -11,7 +11,7 @@ export default {
   mood: 'A studio production sheet: boxed title block, typewriter notes, black shot strips, red camera arrows.',
   fonts: ['Oswald:wght@400;500;600', 'Courier+Prime:ital,wght@0,400;0,700;1,400'],
   css: `
-.theme-classic{background:#fff;color:${INK};font-family:"Courier Prime","Courier New","Noto Sans Arabic","Noto Sans JP",ui-monospace,monospace;--halo:#fff;--arrow:${RED};--guide:#c4c4be}
+.theme-classic{background:#fff;color:${INK};font-family:"Courier Prime","Courier New","Noto Sans Arabic","Noto Sans JP",ui-monospace,monospace;--halo:#fff;--arrow:${RED};--guide:#c4c4be;--a-sky:#ebeae5;--a-gr:#d9d8d2;--a-md:#b4b3ac;--a-ink:#33332f;--a-ac:#d9594e;--a-lt:#fbfbf8}
 .theme-classic .tb{border:.5mm solid ${INK};gap:0}
 .theme-classic .tb-main{flex:1;padding:0 4mm;border-inline-end:.3mm solid ${INK}}
 .theme-classic .tb-title{font-family:"Oswald","Arial Narrow",sans-serif;font-weight:600;font-size:17pt;line-height:1.15;text-transform:uppercase;letter-spacing:.03em}

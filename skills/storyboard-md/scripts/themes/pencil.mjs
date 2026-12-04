@@ -11,7 +11,7 @@ export default {
   mood: 'An animator’s board: hand lettering, sketchy frames, blue-pencil guides, red-pencil arrows.',
   fonts: ['Caveat:wght@500;700', 'Patrick+Hand'],
   css: `
-.theme-pencil{background:#f2f4f2;background-image:radial-gradient(circle at 1px 1px,#dfe3df .45px,transparent .6px);background-size:4mm 4mm;color:${GRAPHITE};font-family:"Patrick Hand","Comic Sans MS","Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#f2f4f2;--arrow:${RED};--guide:${BLUE}}
+.theme-pencil{background:#f2f4f2;background-image:radial-gradient(circle at 1px 1px,#dfe3df .45px,transparent .6px);background-size:4mm 4mm;color:${GRAPHITE};font-family:"Patrick Hand","Comic Sans MS","Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#f2f4f2;--arrow:${RED};--guide:${BLUE};--a-sky:#f4f7fb;--a-gr:#e2e9f1;--a-md:#bfd3ec;--a-ink:#4a525e;--a-ac:#ee8a78;--a-lt:#ffffff}
 .theme-pencil .tb{border-bottom:.45mm solid ${GRAPHITE};padding-bottom:1.2mm;align-items:flex-end;border-radius:0 0 2mm 6mm / 0 0 .8mm 1mm}
 .theme-pencil .tb-main{flex:1}
 .theme-pencil .tb-title{font-family:"Caveat","Patrick Hand",cursive;font-weight:700;font-size:25pt;line-height:1}

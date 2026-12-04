@@ -12,7 +12,7 @@ export default {
   mood: 'A calm agency board: white page, soft rounded frames, teal labels, orange camera arrows.',
   fonts: ['Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800', 'DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400'],
   css: `
-.theme-clean{background:#fff;color:${INK};font-family:"DM Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#fff;--arrow:${ORANGE};--guide:#cdd2d8}
+.theme-clean{background:#fff;color:${INK};font-family:"DM Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#fff;--arrow:${ORANGE};--guide:#cdd2d8;--a-sky:#e3e8ee;--a-gr:#cfd6de;--a-md:#aeb9c5;--a-ink:#38424e;--a-ac:#ff8a57;--a-lt:#f8fafb}
 .theme-clean .tb{align-items:center;border-bottom:.3mm solid #e1e4e8;padding-bottom:2mm}
 .theme-clean .tb-main{flex:1}
 .theme-clean .tb-title{font-family:"Bricolage Grotesque","DM Sans",sans-serif;font-weight:800;font-size:19pt;line-height:1.1;letter-spacing:-.015em}

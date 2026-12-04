@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- Placeholder frame art: frames with no image now show a flat, theme-coloured scene chosen from the shot size and the action text. Set `"art": "none"` to keep frames empty.
+
 ## [0.1.0] - 2026-12-03
 
 First release.

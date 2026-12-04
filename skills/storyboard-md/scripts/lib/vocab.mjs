@@ -11,6 +11,9 @@ export const FORMATS = {
 export const FORMAT_IDS = Object.keys(FORMATS);
 export const DEFAULT_FORMAT = '16:9';
 
+/** Placeholder art for frames without an image: "auto" draws a themed scene, "none" leaves the frame empty. */
+export const ART_MODES = ['auto', 'none'];
+
 export const LAYOUTS = ['grid', 'rows'];
 export const DEFAULT_LAYOUT = 'grid';
 export const PER_PAGE = { min: 2, max: 9 };

@@ -5,8 +5,9 @@
 
 import { esc, langDir, fmtDur, fmtTime } from './text.mjs';
 import { PAPERS, DEFAULT_PAPER } from './papers.mjs';
-import { FORMATS, DEFAULT_FORMAT, DEFAULT_LAYOUT, LAYOUTS, SIZES, MOVES, safeImage, defaultPerPage, PER_PAGE } from './vocab.mjs';
+import { ART_MODES, FORMATS, DEFAULT_FORMAT, DEFAULT_LAYOUT, LAYOUTS, SIZES, MOVES, safeImage, defaultPerPage, PER_PAGE } from './vocab.mjs';
 import { moveMarkup, guideMarkup } from './moves.mjs';
+import { artMarkup } from './art.mjs';
 import { planSheet, paginate, MARGIN, HEAD, FOOT, SECT, GUT, ROW_GAP } from './layout.mjs';
 import { THEMES, THEME_IDS, DEFAULT_THEME } from '../themes/index.mjs';
 
@@ -37,6 +38,9 @@ body{background:#cfd2d0;display:flex;flex-direction:column;align-items:center;ga
 .frame{position:relative;flex:none;overflow:hidden;align-self:center}
 .row>.frame{align-self:flex-start}
 .frame svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden}
+.art .sky{fill:var(--a-sky,#e8eaed)}.art .gr{fill:var(--a-gr,#d3d7dc)}.art .md{fill:var(--a-md,#b9bfc7)}.art .ink{fill:var(--a-ink,#3a4049)}.art .ac{fill:var(--a-ac,#f08a5d)}.art .lt{fill:var(--a-lt,#fafafa)}
+.art .acs,.art .lts,.art .inks{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.art .acs{stroke:var(--a-ac,#f08a5d);stroke-width:1.5px}.art .lts{stroke:var(--a-lt,#fafafa);stroke-width:.9px}.art .inks{stroke:var(--a-ink,#3a4049);stroke-width:1.3px}
 .f-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .mv .halo,.mv .ln{stroke-linecap:round;stroke-linejoin:round}
 .mv .halo{color:var(--halo);stroke:currentColor;fill:currentColor;stroke-width:5.4px}
@@ -130,7 +134,9 @@ function frame(s, ctx) {
   const box = `viewBox="0 0 ${W} 100"`;
   return (
     `<div class="frame" style="width:${geom.fw}mm;height:${geom.fh}mm">` +
-    (img ? `<img class="f-img" src="${esc(img)}" alt="">` : guides ? `<svg class="gd" ${box} aria-hidden="true">${guideMarkup(W)}</svg>` : '') +
+    (img
+      ? `<img class="f-img" src="${esc(img)}" alt="">`
+      : (ctx.art && !s.blank ? `<svg class="art" ${box} aria-hidden="true">${artMarkup(s, W)}</svg>` : '') + (guides ? `<svg class="gd" ${box} aria-hidden="true">${guideMarkup(W)}</svg>` : '')) +
     (arrows ? `<svg class="mv" ${box} aria-hidden="true"><g class="halo">${arrows}</g><g class="ln">${arrows}</g></svg>` : '') +
     (move ? `<span class="f-move">${esc(MOVES[move])}</span>` : '') +
     `</div>`
@@ -183,8 +189,8 @@ function blankCell(ctx) {
   const rows = ctx.layout === 'rows';
   const lines = '<span class="ruled"></span>'.repeat(rows ? 6 : 4);
   const head = `<div class="c-head"><span class="c-no"><span class="sh">&nbsp;</span></span><span class="sp"></span></div>`;
-  if (rows) return `<figure class="cell row blank">${frame({}, ctx)}<div class="side">${head}<div class="nt">${lines}</div></div></figure>`;
-  return `<figure class="cell blank">${head}${frame({}, ctx)}<div class="cap">${lines}</div></figure>`;
+  if (rows) return `<figure class="cell row blank">${frame({ blank: true }, ctx)}<div class="side">${head}<div class="nt">${lines}</div></div></figure>`;
+  return `<figure class="cell blank">${head}${frame({ blank: true }, ctx)}<div class="cap">${lines}</div></figure>`;
 }
 
 function titleBlock(doc, ctx, pageNo, pageTotal) {
@@ -257,7 +263,9 @@ ${body}
 
 function context(doc, opts) {
   const r = resolve(doc, opts);
-  return { ...r, guides: (opts.guides ?? doc.guides) !== false, blanks: (opts.blanks ?? doc.blanks) === true };
+  const art = opts.art ?? doc.art ?? 'auto';
+  if (!ART_MODES.includes(art)) throw new Error(`unknown art "${art}"; use one of: ${ART_MODES.join(', ')}`);
+  return { ...r, guides: (opts.guides ?? doc.guides) !== false, blanks: (opts.blanks ?? doc.blanks) === true, art: art !== 'none' };
 }
 
 /** Render the storyboard. Options override the document's theme, paper, format, layout and perPage. */

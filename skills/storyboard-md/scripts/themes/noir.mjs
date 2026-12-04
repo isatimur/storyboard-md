@@ -11,7 +11,7 @@ export default {
   mood: 'A film board on black: Didone title, brass numerals, hairline frames, amber camera arrows.',
   fonts: ['Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,700', 'IBM+Plex+Sans+Condensed:ital,wght@0,400;0,500;0,600;1,400'],
   css: `
-.theme-noir{background:#0d0d0e;color:${PAPER};font-family:"IBM Plex Sans Condensed","Arial Narrow","Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#000;--arrow:${AMBER};--guide:#3b3a38}
+.theme-noir{background:#0d0d0e;color:${PAPER};font-family:"IBM Plex Sans Condensed","Arial Narrow","Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#000;--arrow:${AMBER};--guide:#3b3a38;--a-sky:#3d3d45;--a-gr:#26262b;--a-md:#56565f;--a-ink:#0b0b0c;--a-ac:${AMBER};--a-lt:#b9b2a0}
 .theme-noir .tb{align-items:center;border-top:.3mm solid ${BRASS};border-bottom:.3mm solid ${BRASS};padding:0 1mm;position:relative}
 .theme-noir .tb::after{content:"";position:absolute;inset:.9mm 0;border-top:.15mm solid #6a5a36;border-bottom:.15mm solid #6a5a36;pointer-events:none}
 .theme-noir .tb-main{flex:1;padding-inline-start:3mm}
