@@ -16,6 +16,7 @@ One storyboard is one JSON object with a list of shots. The JSON Schema is in [.
 | `layout` | no | `grid` or `rows` | | `grid`: the notes sit under each frame. `rows`: the notes sit beside it. Default `grid`. |
 | `perPage` | no | whole number, 2 to 9 | | Frames per page. Default 6 for `grid`, 3 for `rows`, 4 for `9:16`. |
 | `guides` | no | true or false | | Rule-of-thirds guides in frames with no image. Default true. |
+| `art` | no | `auto` or `none` | `auto` | Frames with no image get a flat placeholder scene drawn in the theme colours, chosen from the shot size and the words in `action` (set, props, figures). `none` leaves them empty. |
 | `blanks` | no | true or false | | Fill the empty slots on the last page with blank frames to sketch in. Default false. |
 | `theme` | no | `classic`, `pencil`, `clean`, `noir` or `social` | | Default `classic`. See [themes.md](themes.md). |
 | `paper` | no | `a4` or `letter` | | Landscape. Default `a4`. |

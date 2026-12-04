@@ -16,7 +16,7 @@ storyboard-md is an agent skill for Claude Code, Cursor, Codex and other coding 
 - Turns a shot list into a small JSON file, and the JSON into print-ready sheets: A4 or US Letter, landscape.
 - Frames at 16:9, 2.39:1, 9:16, 1:1 or 4:3. Two to nine frames per page, as a grid or as rows with the notes beside each frame.
 - Each shot has a scene and shot number, a size (WS, MS, CU and more), a camera move drawn as an arrow (pan, tilt, dolly, track, zoom, crane, arc, handheld), a duration, action, dialogue and sound.
-- Frames are empty for sketching, or hold an image. The sheet keeps a running total of the time.
+- Frames hold an image, or a flat placeholder scene drawn from the shot size and the action text (`"art": "none"` leaves them empty for sketching). The sheet keeps a running total of the time.
 - A title block with project, client, director, version, date and "Page x of y".
 - Five themes, each with its own type and layout. Escapes all user text. Right-to-left pages for Arabic, Hebrew, Persian and Urdu.
 - Runs on Node 20 or newer with no dependencies. Playwright is optional, for PDF export.

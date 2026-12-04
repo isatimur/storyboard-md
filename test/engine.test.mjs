@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { validate, LIMITS, SHOT_LIMITS, REQUIRED, MAX_SHOTS, MAX_DURATION } from '../skills/storyboard-md/scripts/lib/validate.mjs';
 import { renderBoard, renderPreview, resolve, pageCount } from '../skills/storyboard-md/scripts/lib/render.mjs';
 import { planSheet, paginate, bodyBox, GUT } from '../skills/storyboard-md/scripts/lib/layout.mjs';
+import { artMarkup } from '../skills/storyboard-md/scripts/lib/art.mjs';
 import { moveMarkup } from '../skills/storyboard-md/scripts/lib/moves.mjs';
 import { textDir, langDir, esc, fmtDur, fmtTime } from '../skills/storyboard-md/scripts/lib/text.mjs';
 import { PAPERS, PAPER_IDS } from '../skills/storyboard-md/scripts/lib/papers.mjs';
@@ -110,7 +111,7 @@ test('the skill copy of the schema matches schema/, and both match the engine', 
   for (const [k, max] of Object.entries(SHOT_LIMITS)) assert.equal(item[k].maxLength, max, k);
   assert.equal(item.duration.maximum, MAX_DURATION);
   assert.equal(schema.properties.shots.maxItems, MAX_SHOTS);
-  assert.deepEqual(Object.keys(schema.properties).filter((k) => k !== '$schema').sort(), ['blanks', 'client', 'date', 'director', 'format', 'guides', 'lang', 'layout', 'paper', 'perPage', 'shots', 'theme', 'title', 'version']);
+  assert.deepEqual(Object.keys(schema.properties).filter((k) => k !== '$schema').sort(), ['art', 'blanks', 'client', 'date', 'director', 'format', 'guides', 'lang', 'layout', 'paper', 'perPage', 'shots', 'theme', 'title', 'version']);
 });
 
 test('layout: frames keep their aspect ratio and every cell fits the page', () => {
@@ -267,6 +268,32 @@ test('render: guides show on empty frames, an image replaces them', () => {
   assert.match(pic, /<img class="f-img" src="frames\/one two\.png" alt="">/);
   assert.doesNotMatch(pic, /class="gd"/);
   assert.doesNotMatch(renderBoard({ title: 'T', shots: [{ action: 'a', image: 'javascript:alert(1)' }] }), /<img/);
+});
+
+test('render: placeholder art fills empty frames, "art": "none" turns it off', () => {
+  const doc = { title: 'T', blanks: true, perPage: 3, shots: [{ size: 'WS', action: 'A street at dawn. She waits.' }, { size: 'CU', action: 'A cup of coffee.' }] };
+  const html = renderBoard(doc);
+  assert.equal((html.match(/<svg class="art"/g) || []).length, 2, 'one scene per shot, none on blank frames');
+  assert.doesNotMatch(renderBoard({ ...doc, art: 'none' }), /class="art"/);
+  assert.doesNotMatch(renderBoard(doc, { art: 'none' }), /class="art"/);
+  assert.doesNotMatch(renderBoard({ title: 'T', shots: [{ action: 'a', image: 'a.png' }] }), /class="art"/);
+  assert.match(validate({ ...doc, art: 'lots' }).errors.join(), /"art" is "lots"/);
+  assert.throws(() => renderBoard(doc, { art: 'lots' }), /unknown art/);
+});
+
+test('art: the scene follows the shot size and the action words', () => {
+  const wide = artMarkup({ size: 'WS', action: 'A ferry by the pier. Nora waits.' }, 177.8);
+  const insert = artMarkup({ size: 'INS', action: 'A paper cup on the sill.' }, 177.8);
+  assert.notEqual(wide, insert);
+  assert.equal(artMarkup({ size: 'WS', action: 'A ferry by the pier. Nora waits.' }, 177.8), wide, 'same input, same scene');
+  for (const size of ['EWS', 'WS', 'MWS', 'MS', 'MCU', 'CU', 'ECU', 'OTS', '2S', 'POV', 'INS', 'AER', undefined]) {
+    for (const W of [56.25, 100, 177.8, 239]) {
+      const svg = artMarkup({ size, action: '' }, W);
+      assert.ok(svg.length > 50, `${size} at ${W} draws something`);
+      assert.doesNotMatch(svg, /NaN|undefined/);
+    }
+  }
+  assert.doesNotMatch(artMarkup({ size: 'MS', action: '<script>alert(1)</script>' }, 100), /script|alert/);
 });
 
 test('render: blank frames fill the last page only when asked', () => {

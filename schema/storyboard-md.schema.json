@@ -17,6 +17,7 @@
     "layout": { "enum": ["grid", "rows"], "default": "grid", "description": "grid: frame with notes underneath. rows: frame with notes beside it." },
     "perPage": { "type": "integer", "minimum": 2, "maximum": 9, "description": "Frames per page. Default 6 for grid, 3 for rows, 4 for 9:16." },
     "guides": { "type": "boolean", "default": true, "description": "Draw rule-of-thirds guides in frames that have no image." },
+    "art": { "enum": ["auto", "none"], "default": "auto", "description": "auto: draw a flat placeholder scene in frames that have no image, chosen from the shot size and the action text. none: leave the frame empty." },
     "blanks": { "type": "boolean", "default": false, "description": "Fill the empty slots on the last page with blank frames for sketching." },
     "theme": { "enum": ["classic", "pencil", "clean", "noir", "social"], "default": "classic" },
     "paper": { "enum": ["a4", "letter"], "default": "a4", "description": "Landscape." },

@@ -12,7 +12,7 @@ export default {
   mood: 'A vertical-video board: wide display type, chunky pink, lemon and aqua pills, hard-shadow frames.',
   fonts: ['Unbounded:wght@500;700;800', 'Figtree:ital,wght@0,400;0,500;0,700;1,400'],
   css: `
-.theme-social{background:#fff;background-image:radial-gradient(circle,#ffd3e5 .3mm,transparent .38mm);background-size:5mm 5mm;color:${INK};font-family:"Figtree","Avenir Next",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#fff;--arrow:${PINK};--guide:#ffb5d3}
+.theme-social{background:#fff;background-image:radial-gradient(circle,#ffd3e5 .3mm,transparent .38mm);background-size:5mm 5mm;color:${INK};font-family:"Figtree","Avenir Next",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--halo:#fff;--arrow:${PINK};--guide:#ffb5d3;--a-sky:#fff0a0;--a-gr:#9aeee3;--a-md:#ffb3d3;--a-ink:#15121f;--a-ac:${PINK};--a-lt:#ffffff}
 .theme-social .tb{align-items:center}
 .theme-social .tb-main{flex:1}
 .theme-social .tb-title{font-family:"Unbounded","Figtree",sans-serif;font-weight:800;font-size:15.5pt;line-height:1.2;letter-spacing:-.01em;text-transform:uppercase}

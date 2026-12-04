@@ -11,7 +11,7 @@ metadata:
 
 # storyboard-md
 
-Turn the user's shot list into storyboard sheets. Each shot gets a frame, a shot number, a size, a camera move drawn as an arrow, a duration, and notes for action, dialogue and sound. The output is one HTML file. The user opens it and prints it, or saves it as PDF. Frames stay empty for sketching, or hold an image.
+Turn the user's shot list into storyboard sheets. Each shot gets a frame, a shot number, a size, a camera move drawn as an arrow, a duration, and notes for action, dialogue and sound. The output is one HTML file. The user opens it and prints it, or saves it as PDF. Frames without an image show a flat placeholder scene chosen from the shot size and the action text; set `"art": "none"` for empty frames to sketch in.
 
 ## Run the engine
 
@@ -42,9 +42,9 @@ Ask in one message for what you do not have yet:
 - The project title. Optional: client, director, version, date.
 - The shots: for each one the action, and ideally the size, the camera move, the length in seconds, the dialogue and the sound.
 - The frame format: 16:9 (default), 2.39:1 (cinema), 9:16 (vertical social), 1:1 (square) or 4:3.
-- Where the frames will come from: empty boxes to sketch in (default), or image files.
+- Where the frames will come from: placeholder scenes (default), empty boxes to sketch in (`"art": "none"`), or image files.
 
-If the user says "no questions", take the defaults: format 16:9, layout `grid`, six frames per page, paper A4, theme `classic`, empty frames. Say which defaults you took. Work out size and move from the action only when it is obvious (a "close on her hands" is `CU`); otherwise leave them out.
+If the user says "no questions", take the defaults: format 16:9, layout `grid`, six frames per page, paper A4, theme `classic`, placeholder art. Say which defaults you took. Work out size and move from the action only when it is obvious (a "close on her hands" is `CU`); otherwise leave them out.
 
 ### 2. Write the JSON
 

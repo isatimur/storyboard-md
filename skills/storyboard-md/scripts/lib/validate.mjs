@@ -4,7 +4,7 @@
 import { THEME_IDS } from '../themes/index.mjs';
 import { PAPER_IDS } from './papers.mjs';
 import { charCount } from './text.mjs';
-import { FORMAT_IDS, LAYOUTS, PER_PAGE, SIZE_IDS, MOVE_IDS, safeImage } from './vocab.mjs';
+import { ART_MODES, FORMAT_IDS, LAYOUTS, PER_PAGE, SIZE_IDS, MOVE_IDS, safeImage } from './vocab.mjs';
 
 export const LIMITS = { title: 120, client: 80, director: 80, version: 24, date: 40 };
 export const SHOT_LIMITS = { scene: 12, shot: 12, action: 400, dialogue: 400, sound: 300 };
@@ -12,7 +12,7 @@ export const MAX_SHOTS = 200;
 export const MAX_DURATION = 3600;
 export const MAX_IMAGE = 262144;
 export const REQUIRED = ['title', 'shots'];
-const FIELDS = ['$schema', 'title', 'client', 'director', 'version', 'date', 'format', 'layout', 'perPage', 'guides', 'blanks', 'theme', 'paper', 'lang', 'shots'];
+const FIELDS = ['$schema', 'title', 'client', 'director', 'version', 'date', 'format', 'layout', 'perPage', 'guides', 'blanks', 'art', 'theme', 'paper', 'lang', 'shots'];
 const SHOT_FIELDS = ['scene', 'shot', 'size', 'move', 'duration', 'action', 'dialogue', 'sound', 'image'];
 const LANG = /^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 
@@ -38,6 +38,7 @@ export function validate(doc) {
   }
   if (isText(doc.format) && !FORMAT_IDS.includes(doc.format)) errors.push(`"format" is "${doc.format}"; use one of: ${FORMAT_IDS.join(', ')}`);
   if (isText(doc.layout) && !LAYOUTS.includes(doc.layout)) errors.push(`"layout" is "${doc.layout}"; use one of: ${LAYOUTS.join(', ')}`);
+  if (doc.art !== undefined && !ART_MODES.includes(doc.art)) errors.push(`"art" is ${JSON.stringify(doc.art)}; use one of: ${ART_MODES.join(', ')}`);
   if (isText(doc.theme) && !THEME_IDS.includes(doc.theme)) errors.push(`"theme" is "${doc.theme}"; use one of: ${THEME_IDS.join(', ')}`);
   if (isText(doc.paper) && !PAPER_IDS.includes(doc.paper)) errors.push(`"paper" is "${doc.paper}"; use one of: ${PAPER_IDS.join(', ')}`);
   if (isText(doc.lang) && !LANG.test(doc.lang)) errors.push(`"lang" is "${doc.lang}"; use a language tag such as "en", "pt-BR" or "ar"`);
